@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 2;
+}
+
+h1 {
+    color: #ff4081;
+}
+
+h2 {
+    margin: 10px 0;
+    color: #333;
+}
+
+/* Photo */
+.photo {
+    width: 200px;
+    height: 260px;
+    margin: 15px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 4px solid #ff4081;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Text */
+p {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+/* Button */
+button {
+    padding: 12px 20px;
+    background: #ff4081;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e73370;
+}
+
+/* Canvas */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
